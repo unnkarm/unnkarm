@@ -77,22 +77,6 @@ I'm a Computer Science undergraduate interested in **Machine Learning, Deep Lear
 
 ## 🚀 Projects
 
-### 🛡️ [VanguardX — Predictive Health Intelligence](https://github.com/unnkarm/healthdashx)
-
-A machine learning application that analyses heart rate, SpO₂ and fatigue indicators to estimate recovery timelines and detect unusual patterns.
-
-- **ML:** Random Forest, Feature Engineering
-- **Libraries:** Scikit-learn, Pandas, NumPy
-- **Deployment:** [Live Demo](https://vanguardx-mhvdvusptgkamty3zmhy25.streamlit.app/)
-
-### 🔍 [JobFitX — Resume Matching Engine](https://github.com/unnkarm/jobfitx)
-
-An NLP-based application that compares resumes with job descriptions and identifies matching skills and potential gaps.
-
-- **ML/NLP:** TF-IDF, Cosine Similarity
-- **Libraries:** Scikit-learn, Pandas
-- **Deployment:** [Live Demo](https://jobfitx-rkl95gfptrbivq4p8rvnae.streamlit.app/)
-
 ### 🧠 [MindSaathi — Cognitive Assessment Platform](https://github.com/unnkarm/MindSaathi)
 
 A full-stack application that analyses digital cognitive test results and provides risk assessments with AI-generated explanations.
