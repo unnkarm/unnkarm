@@ -85,9 +85,9 @@ A sports intelligence platform focused on transforming performance data into act
 - **Tech:** Python, Data Analytics, Machine Learning
 - **Platform:** [Live Demo](https://orvyn-x.vercel.app/)
 
-### 🚀 [TERREX — AI-Powered Intelligence Platform](https://github.com/unnkarm/terrex)
+### 🚀 [TERREX — Satellite Intelligence Platform](https://github.com/unnkarm/terrex)
 
-An AI-powered platform designed to process information, generate insights and support intelligent decision-making.
+An offline AI-powered satellite intelligence platform that enables semantic image search, similar-location discovery, and reliable multi-temporal change detection with false-alarm suppression.
 
 - **AI/ML:** Machine Learning, AI Integration
 - **Focus:** Intelligent Data Processing, Analytics
