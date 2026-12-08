@@ -112,6 +112,15 @@ A reproducible cricket performance evaluation engine that analyses ball-by-ball 
 - **Dashboard:** Streamlit
 - **Testing:** Pytest, 11 Tests
 
+
+### 🏎️ [Apex Grid X — Formula 1 Intelligence Platform](https://github.com/unnkarm/ApexGridX.git)
+
+A visual Formula 1 intelligence platform combining live race tracking, pit-stop and tire strategy analytics, AI-powered race explanations, and fan communities.
+- **Race & Strategy:** Live Race Tracking, Pit & Tire Strategy Analytics
+- **AI & Data:** AI Race Explanations, Telemetry & Race Insights
+- **Interface & Social:** Interactive Visual Dashboard, Fan Communities
+- **Platform:** [Live Demo](https://apex-grid-x.vercel.app/)
+
 ---
 
 ## 📊 GitHub Statistics
