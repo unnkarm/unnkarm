@@ -77,32 +77,40 @@ I'm a Computer Science undergraduate interested in **Machine Learning, Deep Lear
 
 ## 🚀 Projects
 
+### 🏏 [ORVYNX — Sports Analytics Platform](https://orvyn-x.vercel.app/)
+
+A sports intelligence platform focused on transforming performance data into actionable insights through analytics and data-driven exploration.
+
+- **Focus:** Sports Analytics, Performance Intelligence
+- **Tech:** Python, Data Analytics, Machine Learning
+- **Platform:** [Live Demo](https://orvyn-x.vercel.app/)
+
+### 🚀 [TERREX — AI-Powered Intelligence Platform](https://github.com/unnkarm/terrex)
+
+An AI-powered platform designed to process information, generate insights and support intelligent decision-making.
+
+- **AI/ML:** Machine Learning, AI Integration
+- **Focus:** Intelligent Data Processing, Analytics
+
 ### 🧠 [MindSaathi — Cognitive Assessment Platform](https://github.com/unnkarm/MindSaathi)
 
 A full-stack application that analyses digital cognitive test results and provides risk assessments with AI-generated explanations.
 
 - **ML:** Feature Extraction, Risk Classification
-- **AI:** RAG, LLM-based explanations
+- **AI:** RAG, LLM-based Explanations
 - **Frontend:** [Live Demo](https://mind-saathi.vercel.app/)
 - **Backend:** [API](https://mindsaathi-backend.onrender.com/)
 
 *An exploratory screening tool, not a medical diagnostic system.*
 
-### 💰 [WalletoX — Financial Analytics](https://github.com/unnkarm/walletox)
+### 📊 [NERV — Cricket Performance Intelligence](https://github.com/unnkarm/NERV)
 
-A financial analytics application that tracks spending patterns, detects unusual transactions and forecasts expenses.
+A reproducible cricket performance evaluation engine that analyses ball-by-ball data to quantify player contributions and evaluate performance under pressure.
 
-- **ML:** Isolation Forest, Linear Regression
-- **Libraries:** Scikit-learn, Pandas, NumPy
-- **Deployment:** [Live Demo](https://walletox-j9ap33kwd5xvaa3eycwcli.streamlit.app/)
-
-### 🎙️ [MeetPilot AI — Meeting Assistant](https://github.com/unnkarm/meetpilot)
-
-An AI-powered meeting assistant that transcribes conversations, generates summaries and extracts action items.
-
-- **AI/NLP:** Speech-to-Text, LLM Summarization
-- **Backend:** FastAPI, WebSockets
-- **Deployment:** [Live Demo](https://meetpilot-ai-agent.vercel.app/)
+- **Analytics:** Batting/Bowling Value Over Expectation (VOE)
+- **ML/Data:** Pressure Scoring, Performance Metrics, Pandas
+- **Dashboard:** Streamlit
+- **Testing:** Pytest, 11 Tests
 
 ---
 
