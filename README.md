@@ -172,9 +172,7 @@ A visual Formula 1 intelligence platform combining live race tracking, pit-stop 
   <a href="https://www.linkedin.com/in/unnita-karmakar-b216a9378">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://x.com/unnkarm">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
+
   <a href="mailto:unnitakarmakar2005@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
